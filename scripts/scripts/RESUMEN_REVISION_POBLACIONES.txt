@@ -1,0 +1,31 @@
+Revisión de poblaciones Oracle recibidas
+
+Ciudad: 65
+Hotel: 20
+TipoHabitacion: 10
+Comodidad: 10
+Servicio: 10
+Hotel_TipoHabitacion: 200
+Habitacion: 200
+TipoHabitacion_Comodidad: 26
+TipoHabitacion_Servicio: 60
+Usuario: 332
+  - Clientes: 300
+  - Administradores: 32
+Reserva: 420
+  - Aprobado: 340
+  - En espera: 80
+Reserva_Servicio: 180
+
+Observación importante:
+El RF1 del enunciado exige crear reseña solo para reservas con estado "completada".
+En tu población actual no existe el estado "Completada"; solo existen "Aprobado" y "En espera".
+Para las pruebas puedes:
+1. Usar estado_reserva = 'Aprobado' AND fecha_salida < SYSDATE como equivalente operativo de completada.
+2. O modificar algunas reservas aprobadas y finalizadas a estado 'Completada', si tu restricción CHECK lo permite.
+
+Población Mongo generada:
+Reseñas: 340
+Hoteles cubiertos: 20
+Reseñas destacadas: 20
+Reseñas con respuesta de administrador: 217
